@@ -1,4 +1,4 @@
-# 🎨 ITom Dev | Interactive 3D WebGL Portfolio
+# 🎨 Suyash Agrahari | Interactive 3D AI Engineer Portfolio
 
 <div align="center">
   <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" alt="React" />
@@ -6,11 +6,12 @@
   <img src="https://img.shields.io/badge/R3F-9.4-purple?style=for-the-badge&logo=react" alt="React Three Fiber" />
   <img src="https://img.shields.io/badge/GSAP-3.14-green?style=for-the-badge&logo=greensock" alt="GSAP" />
   <img src="https://img.shields.io/badge/Vite-7.2-646CFF?style=for-the-badge&logo=vite" alt="Vite" />
+  <img src="https://img.shields.io/badge/AI-LangChain-00A67E?style=for-the-badge&logo=chainlink" alt="LangChain" />
 </div>
 
 <br/>
 
-Welcome to the open-source repository of **Tomasz "ITom" Szmajda's** interactive 3D Web Developer portfolio. This project pushes the limits of modern web technologies by blending spatial WebGL computing, complex React ecosystems, and highly optimized frontend engineering.
+Welcome to the repository of **Suyash Agrahari's** interactive 3D AI Engineer portfolio. This project showcases the intersection of cutting-edge AI agent development and immersive 3D web experiences, blending spatial WebGL computing, complex React ecosystems, and highly optimized frontend engineering.
 
 > [!NOTE]
 > Ensure hardware acceleration is enabled in your browser settings to experience the smooth 60 FPS high-tier rendering of this application.
@@ -56,8 +57,8 @@ To run this application natively on your local machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ITomPoland/portfolio-itom.git
-   cd portfolio-itom
+   git clone https://github.com/suyashagrahari/portfolio-suyash.git
+   cd portfolio-suyash
    ```
 
 2. **Install dependencies:**
@@ -86,4 +87,27 @@ All PRs improving the shader physics, 3D math logic, or component memoization ru
 
 ---
 
-*Designed and Developed by [Tomasz Szmajda (ITom Dev)](https://itomdev.com).*
+## 🤖 About the Developer
+
+**Suyash Agrahari** is a Software Engineer at HireQuotient specializing in AI agent development and full-stack engineering. With expertise in:
+
+- **AI Technologies**: LangChain, LangGraph, OpenAI SDK, autonomous multi-agent systems
+- **Frontend**: React.js, Next.js, Redux Toolkit, Three.js, Tailwind CSS
+- **Backend**: Node.js, Express.js, MongoDB, PostgreSQL, Redis
+- **Cloud**: AWS (Lambda, EC2, S3), Docker, GitHub Actions
+
+This portfolio demonstrates the fusion of AI engineering expertise with creative 3D web development, featuring an immersive WebGL corridor that guides visitors through projects, skills, and achievements.
+
+### 🌟 Featured Projects
+- **DrawFlow** ([drawflow.in](https://drawflow.in)) - Open-source collaborative diagramming platform
+- **SubhSandesh** ([subhsandesh.in](https://subhsandesh.in)) - Full-stack digital celebration platform with 500+ users
+- **Autonomous AI Agents** - Production systems at HireQuotient boosting efficiency by 65%+
+
+### 📫 Connect
+- **Email**: suyashagrahari2121@gmail.com
+- **LinkedIn**: [linkedin.com/in/suyash-agrahari](https://linkedin.com/in/suyash-agrahari)
+- **GitHub**: [github.com/suyashagrahari](https://github.com/suyashagrahari)
+
+---
+
+*Designed and Developed by [Suyash Agrahari](https://suyashagrahari.dev) | AI Engineer & Full Stack Developer*
