@@ -57,8 +57,8 @@ To run this application natively on your local machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/suyashagrahari/portfolio-suyash.git
-   cd portfolio-suyash
+   git clone https://github.com/suyashagrahari/suyash-portfolio-v2.git
+   cd suyash-portfolio-v2
    ```
 
 2. **Install dependencies:**
